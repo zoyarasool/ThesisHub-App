@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (light). Material 3 colors come from colors.xml -->
+    <style name="Base.Theme.ThesisHub" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/button_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/app_bg</item>
+    </style>
+
+    <style name="Theme.ThesisHub" parent="Base.Theme.ThesisHub" />
+
+    <!-- Outlined text box used on all forms -->
+    <style name="Widget.ThesisHub.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+</resources>

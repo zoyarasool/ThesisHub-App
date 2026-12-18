@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App colors (light mode). Dark versions are in values-night/colors.xml -->
+    <color name="app_bg">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_border">#E2E8F0</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="primary">#4338CA</color>
+    <color name="button_primary">#4338CA</color>
+    <color name="primary_light">#E0E7FF</color>
+</resources>

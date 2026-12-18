@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#4338CA">
+
+    <ImageView
+        android:id="@+id/imageViewSplashLogo"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@drawable/ic_proposals"
+        android:tint="#FFFFFF"
+        android:contentDescription="ThesisHub logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:id="@+id/textViewSplashName"
+        android:text="ThesisHub"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:id="@+id/textViewSplashTagline"
+        android:text="Your Thesis Journey."
+        android:textColor="#E0E7FF"
+        android:textSize="14sp" />
+
+</LinearLayout>

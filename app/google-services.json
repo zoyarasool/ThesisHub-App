@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "113156119903",
+    "firebase_url": "https://thesishub-fee6f-default-rtdb.firebaseio.com",
+    "project_id": "thesishub-fee6f",
+    "storage_bucket": "thesishub-fee6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113156119903:android:2d2bac970f6d84fc352aea",
+        "android_client_info": {
+          "package_name": "com.example.thesishub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBgTAjbRzrs0kpXA6gras1lML5S9QXed8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
